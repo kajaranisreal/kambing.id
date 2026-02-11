@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | M.RAZLAN</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e293b, #2563eb);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      color: #1e293b;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #2563eb;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about p {
+      line-height: 1.8;
+    }
+
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 15px;
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .skills li {
+      background: white;
+      padding: 12px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      font-weight: bold;
+    }
+    .skills img{
+      width: 350px;
+      height: 350px;
+      
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .project-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #2563eb;
+    }
+
+    .contact p {
+      margin: 8px 0;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #1e293b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <!-- FOTO PROFIL -->
+    <img src="profil.jpeg" alt="Foto Profil">
+
+    <h1>LAN</h1>
+    <p>JUAL BELI KAMBINNG | MURAH | CEPAT DAN BERKUALITAS</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Saya adalah seorang pengusaha kambing yang masih pemula saya memiliki  minat dalam dunia bisnis perhewanan terutama kambing, selain kambing saya juga menjual rumput.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills">
+    <h2>Skill</h2>
+    <ul>
+      
+      <img src="kambing.jpg" alt="Foto Profil">
+       <img src="wedus.jpg" alt="Foto Profil">
+    
+      
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <h2>Project</h2>
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>Jual Kambing</h3>
+        <p>Penghasilan Jual Kambing Tergantung Dari Harga Pasar.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Penghasilan Dari Jual Rumput</h3>
+        <p>Sehari sekitar 100ribu Karena Satu bentel Harganya 25Ribu.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Kontak</h2>
+    <p>WhatsApp: <a href="#">082144951766</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 M.RAZLAN</p>
+  </footer>
+
+</body>
+</html>
